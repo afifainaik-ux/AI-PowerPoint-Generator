@@ -70,4 +70,4 @@ python main.py --demo        # sample deck, no API key needed
 Images and charts, per-slide citations, more layouts and custom templates.
 
 ---
-Built as an internship project, with help from Claude (AI).
+Built as an internship project.
